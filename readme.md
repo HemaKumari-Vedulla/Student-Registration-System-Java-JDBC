@@ -17,7 +17,7 @@ This project is designed for **beginners** who are learning:
 
 ---
 
-#Technologies Used
+# Technologies Used
 
 - **Java (JDK 8 or above)**
 - **JDBC (Java Database Connectivity)**
